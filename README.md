@@ -21,12 +21,11 @@ bun add @muddy/ui@github:Busik-dev/muddy-ui#v0.1.0
 />
 ```
 
-2. Import the theme tokens and register the package source in your main CSS file:
+2. Import the theme tokens in your main CSS file (`@source` is included automatically):
 
 ```css
 @import "tailwindcss";
 @import "@muddy/ui/styles.css";
-@source "../node_modules/@muddy/ui/src";
 ```
 
 3. Use the components:
